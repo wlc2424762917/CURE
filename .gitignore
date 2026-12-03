@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bk
+
+# Local experiment outputs
+/results/
+/result/
+/models/value_model_checkpoints/
+/ckpts/
+
+# Local tests
+/tests/
